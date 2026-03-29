@@ -1,3 +1,5 @@
+# Healthcare Claims Mini Analysis
+
 ## Overview
 This notebook presents a basic SQL-based analysis on healthcare claims data, focusing on claim trends and simple insights.
 
